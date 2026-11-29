@@ -62,7 +62,7 @@ python -m pytest -q
 ## Known limits
 
 - Risk flags come from a fixed list of ports and service names. Absence of a flag does not mean a host is safe.
-- Recommendations are the same generic text for every scan.
+- Recommendations are deterministic service/port guidance, not vulnerability verification; unknown services receive a generic exposure review.
 - Only one demo fixture ships.
 
 ## License
