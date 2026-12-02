@@ -1,12 +1,13 @@
 <p align="center">
-  <img src="./readme-banner.svg" alt="CyberRecon Agent — PRIVATE-NETWORK RECON · NMAP · AUDITABLE REPORTS" width="100%" />
+  <img src="./readme-banner.svg" alt="CyberRecon Agent — PRIVATE IPv4 · NMAP XML · AUDITABLE RECON REPORTS" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&labelColor=EF4444" alt="Python" />
-  <img src="https://img.shields.io/badge/Nmap-171717?style=for-the-badge&labelColor=EF4444" alt="Nmap" />
-  <img src="https://img.shields.io/badge/MCP-171717?style=for-the-badge&labelColor=EF4444" alt="MCP" />
-  <img src="https://img.shields.io/badge/Network_Security-171717?style=for-the-badge&labelColor=EF4444" alt="Network Security" />
+  <img src="https://img.shields.io/badge/Nmap_XML_Parsing-E5484D?style=for-the-badge&labelColor=171717" alt="Nmap XML Parsing" />
+  <img src="https://img.shields.io/badge/RFC1918_Target_Gate-F5A524?style=for-the-badge&labelColor=171717" alt="RFC1918 Target Gate" />
+  <img src="https://img.shields.io/badge/Local_MCP_Server-54C6E8?style=for-the-badge&labelColor=171717" alt="Local MCP Server" />
+  <img src="https://img.shields.io/badge/JSONL_Audit_Trail-B48EFA?style=for-the-badge&labelColor=171717" alt="JSONL Audit Trail" />
+  <img src="https://img.shields.io/badge/Rule-Based_Triage-34D399?style=for-the-badge&labelColor=171717" alt="Rule-Based Triage" />
 </p>
 
 <p align="center">
