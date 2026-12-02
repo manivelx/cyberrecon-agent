@@ -1,4 +1,14 @@
-# CyberRecon Agent
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:351010&height=170&section=header&text=CyberRecon%20Agent&fontSize=40&fontColor=ffffff&fontAlignY=42&desc=NETWORK%20RECONNAISSANCE%20%C2%B7%20SECURITY%20AUTOMATION&descAlignY=70&descSize=14" alt="CyberRecon Agent — NETWORK RECONNAISSANCE · SECURITY AUTOMATION" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BUILT%20BY-MANIVELX-E53935?style=for-the-badge&labelColor=171717" alt="Built by manivelx" />
+  <a href="https://github.com/manivelx"><img src="https://img.shields.io/badge/GITHUB-%40manivelx-ffffff?style=for-the-badge&logo=github&logoColor=white&labelColor=171717" alt="GitHub profile" /></a>
+  <a href="https://manivelx.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-VISIT-E53935?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+</p>
+
+---
 
 A small Nmap recon pipeline that only scans private addresses. It runs a scan, parses the XML, flags risky ports and services with fixed rules, and writes a markdown report. It also exposes the scan and parse steps as local MCP tools.
 
