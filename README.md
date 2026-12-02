@@ -1,10 +1,10 @@
 <h1 align="center">CyberRecon Agent</h1>
 <p align="center"><strong>Reconnaissance with explicit boundaries.</strong></p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=20232a&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Nmap_XML-E36A4B?style=flat-square&labelColor=20232a" alt="Nmap XML" />
-  <img src="https://img.shields.io/badge/Model_Context_Protocol-6B8E23?style=flat-square&labelColor=20232a" alt="Model Context Protocol" />
-  <img src="https://img.shields.io/badge/pytest-4B9AC8?style=flat-square&labelColor=20232a&logo=pytest&logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/Python-LANGUAGE-3776AB?style=for-the-badge&labelColor=20232a&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Nmap_XML-SCAN_INPUT-E36A4B?style=for-the-badge&labelColor=20232a" alt="Nmap XML" />
+  <img src="https://img.shields.io/badge/Model_Context_Protocol-INTERFACE-6B8E23?style=for-the-badge&labelColor=20232a" alt="Model Context Protocol" />
+  <img src="https://img.shields.io/badge/pytest-TEST_SUITE-4B9AC8?style=for-the-badge&labelColor=20232a&logo=pytest&logoColor=white" alt="pytest" />
 </p>
 
 CyberRecon Agent provides a constrained Nmap workflow for private IPv4 targets. It validates scan input and Nmap XML, applies deterministic service rules, and writes auditable Markdown reports.
