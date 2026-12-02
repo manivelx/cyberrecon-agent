@@ -1,23 +1,26 @@
-# ⌖ CyberRecon Agent
+<p align="center"><img src="./logo.svg" width="76" alt="Recon radar mark" /></p>
 
-A constrained Nmap reconnaissance workflow for **private IPv4 targets**. It runs or replays a scan, validates Nmap XML, applies deterministic service/port rules, and produces an auditable Markdown report.
+<h1 align="center">CyberRecon Agent</h1>
+<p align="center"><strong>Private-network reconnaissance. Strict boundaries. Evidence you can inspect.</strong></p>
 
-This project was originally built for the Kaggle Vibe Coding Capstone and subsequently hardened.
+CyberRecon Agent provides a constrained Nmap reconnaissance workflow for **private IPv4 targets**. It runs or replays a scan, validates Nmap XML, applies deterministic service and port rules, and produces an auditable Markdown report.
 
-## Run the offline demonstration
+Originally built for the Kaggle Vibe Coding Capstone and subsequently hardened.
 
-No Nmap installation or network scan is needed for demo mode.
+## Try the offline demonstration
+
+No Nmap installation or network scan is needed in demo mode.
 
 ```bash
 pip install -r requirements.txt
 python main.py --target 192.168.1.1 --demo-mode
 ```
 
-The sample XML at `sample_data/nmap_demo_192_168_1_1.xml` passes through the real parsing, analysis and report pipeline. A sample result is available in [examples/sample_report.md](examples/sample_report.md).
+The sample at `sample_data/nmap_demo_192_168_1_1.xml` passes through the real parsing, analysis and report pipeline. See [the sample report](examples/sample_report.md).
 
 ## Run a permitted live scan
 
-Install Nmap first, then scan only a system you own or have explicit permission to assess.
+Install Nmap first. Only scan systems you own or have explicit permission to assess.
 
 ```bash
 python main.py --target 192.168.1.20 --scan-type version
@@ -27,13 +30,13 @@ Live scanning has not been exercised by the automated test suite. UDP and SYN sc
 
 ## Target and input boundaries
 
-- Only IPv4 addresses in `10.0.0.0/8`, `192.168.0.0/16` and `127.0.0.0/8` are accepted.
+- Accepted targets are IPv4 addresses in `10.0.0.0/8`, `192.168.0.0/16` and `127.0.0.0/8`.
 - Hostnames, CIDR ranges, IPv6 and public addresses are rejected.
 - Scan types map to fixed Nmap arguments; arbitrary command-line arguments are not accepted.
 - XML input is size-limited, must be Nmap XML, and rejects DOCTYPE and ENTITY declarations.
-- Requests are recorded in a JSON-lines audit log with requested, completed, failed or rejected status.
+- Requests are written to a JSON-lines audit log with requested, completed, failed or rejected status.
 
-These controls constrain the tool; they do not establish that a particular scan is authorised. Obtain permission before scanning.
+These controls constrain the tool; they do not establish that a scan is authorised. Obtain permission before scanning.
 
 ## Local MCP interface
 
@@ -41,9 +44,14 @@ These controls constrain the tool; they do not establish that a particular scan 
 python mcp_server.py
 ```
 
-The server listens on `127.0.0.1:8080` and exposes `run_nmap_scan(target_ip, scan_type)` and `parse_scan_results(xml_data)`. It is intended for local clients, not public exposure.
+The server binds to `127.0.0.1:8080` and exposes:
 
-## Tests
+- `run_nmap_scan(target_ip, scan_type)`
+- `parse_scan_results(xml_data)`
+
+It is intended for local clients, not public exposure.
+
+## Verify the project
 
 ```bash
 pip install -r requirements-dev.txt
@@ -58,7 +66,7 @@ python -m pytest -q
 - `examples/` — generated example report.
 - `CONTEXT.md` — project security constraints.
 
-## Interpretation limits
+## Reading results correctly
 
 The analyzer uses a fixed list of ports and service names. A flagged service is an exposure worth reviewing, not a confirmed vulnerability; an unflagged host is not necessarily secure. Only one demo fixture is included.
 
