@@ -1,14 +1,14 @@
 <h1 align="center">CyberRecon Agent</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=E53935&center=true&vCenter=true&width=900&lines=PYTHON%20%20%C2%B7%20%20NMAP%20%20%C2%B7%20%20NETWORK-SECURITY%20%20%C2%B7%20%20MCP" alt="python, nmap, network-security, mcp" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=EF4444&center=true&vCenter=true&width=900&lines=PYTHON%20%20%C2%B7%20%20NMAP%20%20%C2%B7%20%20NETWORK-RECON%20%20%C2%B7%20%20MCP" alt="PYTHON, NMAP, NETWORK-RECON, MCP" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PYTHON-171717?style=for-the-badge&labelColor=E53935" alt="python" />
-  <img src="https://img.shields.io/badge/NMAP-171717?style=for-the-badge&labelColor=E53935" alt="nmap" />
-  <img src="https://img.shields.io/badge/NETWORK-SECURITY-171717?style=for-the-badge&labelColor=E53935" alt="network-security" />
-  <img src="https://img.shields.io/badge/MCP-171717?style=for-the-badge&labelColor=E53935" alt="mcp" />
+  <img src="https://img.shields.io/badge/PYTHON-171717?style=for-the-badge&labelColor=EF4444" alt="PYTHON" />
+  <img src="https://img.shields.io/badge/NMAP-171717?style=for-the-badge&labelColor=EF4444" alt="NMAP" />
+  <img src="https://img.shields.io/badge/NETWORK-RECON-171717?style=for-the-badge&labelColor=EF4444" alt="NETWORK RECON" />
+  <img src="https://img.shields.io/badge/MCP-171717?style=for-the-badge&labelColor=EF4444" alt="MCP" />
 </p>
 
 <p align="center">
