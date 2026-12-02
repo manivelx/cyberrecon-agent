@@ -17,7 +17,7 @@
 
 ---
 
-small Nmap recon pipeline that only scans private addresses. It runs a scan, parses the XML, flags risky ports and services with fixed rules, and writes a markdown report. It also exposes the scan and parse steps as local MCP tools.
+mall Nmap recon pipeline that only scans private addresses. It runs a scan, parses the XML, flags risky ports and services with fixed rules, and writes a markdown report. It also exposes the scan and parse steps as local MCP tools.
 
 Originally built for the Kaggle Vibe Coding Capstone, then cleaned up.
 
