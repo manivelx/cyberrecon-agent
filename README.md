@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./logo.svg" width="100%" alt="CyberRecon Agent project banner" />
-</p>
 <h1 align="center">CyberRecon Agent</h1>
 <p align="center"><strong>Reconnaissance with explicit boundaries.</strong></p>
 <p align="center">
