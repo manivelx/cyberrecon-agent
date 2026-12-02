@@ -21,7 +21,6 @@ Originally built for the Kaggle Vibe Coding Capstone, then cleaned up.
 **What it is not:** the "agents" are plain Python classes in a pipeline. There is no LLM call and no API key. The analyzer is a rule list, so it flags well-known ports, not vulnerabilities.
 
 <h2 align="center">• try it in two minutes (no nmap needed) •</h2>
-<hr />
 
 ```bash
 pip install -r requirements.txt
@@ -39,7 +38,6 @@ python main.py --target 192.168.1.20 --scan-type version
 Live mode has not been run in automated tests. UDP and SYN scans usually need root.
 
 <h2 align="center">• safety rules and where they are enforced •</h2>
-<hr />
 
 | Rule | Where | Test |
 |---|---|---|
@@ -52,7 +50,6 @@ Live mode has not been run in automated tests. UDP and SYN scans usually need ro
 Only scan systems you own or have written permission to test. The tool restricts targets to private ranges, but it cannot check that you are authorized.
 
 <h2 align="center">• mcp server •</h2>
-<hr />
 
 ```bash
 python mcp_server.py   # listens on 127.0.0.1:8080
@@ -61,7 +58,6 @@ python mcp_server.py   # listens on 127.0.0.1:8080
 Tools: `run_nmap_scan(target_ip, scan_type)` returns Nmap XML, and `parse_scan_results(xml_data)` returns a JSON summary. The server binds to localhost only.
 
 <h2 align="center">• tests •</h2>
-<hr />
 
 ```bash
 pip install -r requirements-dev.txt
@@ -69,7 +65,6 @@ python -m pytest -q
 ```
 
 <h2 align="center">• layout •</h2>
-<hr />
 
 - `agents/`: `ReconAgent`, `AnalyzerAgent`, `ReporterAgent` and the pipeline that connects them
 - `tools/`: input validation, Nmap run and parse helpers, audit log, report rendering
@@ -79,13 +74,11 @@ python -m pytest -q
 - `CONTEXT.md`: the security rules the code is held to
 
 <h2 align="center">• known limits •</h2>
-<hr />
 
 - Risk flags come from a fixed list of ports and service names. Absence of a flag does not mean a host is safe.
 - Recommendations are deterministic service/port guidance, not vulnerability verification; unknown services receive a generic exposure review.
 - Only one demo fixture ships.
 
 <h2 align="center">• license •</h2>
-<hr />
 
 MIT, see `LICENSE`.
